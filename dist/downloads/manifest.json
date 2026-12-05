@@ -1,29 +1,29 @@
 {
-  "filename": "TrashTrack-1.0.17.apk",
-  "version": "1.0.17",
+  "filename": "TrashTrack-1.0.18.apk",
+  "version": "1.0.18",
   "channel": "Android preview build",
   "minAndroid": "7.0",
   "bytes": 71356956,
-  "sha256": "58743757ba0e0310dd0ecb026da6c31a2113c458b12816b127556abf5df967a0",
+  "sha256": "77730096545cd29c91f408d59d0efd9d077c88687718025126e9c545335da85a",
   "parts": [
     {
-      "url": "downloads/trashtrack-1.0.17-1.bin",
+      "url": "downloads/trashtrack-1.0.18-1.bin",
       "bytes": 16777216
     },
     {
-      "url": "downloads/trashtrack-1.0.17-2.bin",
+      "url": "downloads/trashtrack-1.0.18-2.bin",
       "bytes": 16777216
     },
     {
-      "url": "downloads/trashtrack-1.0.17-3.bin",
+      "url": "downloads/trashtrack-1.0.18-3.bin",
       "bytes": 16777216
     },
     {
-      "url": "downloads/trashtrack-1.0.17-4.bin",
+      "url": "downloads/trashtrack-1.0.18-4.bin",
       "bytes": 16777216
     },
     {
-      "url": "downloads/trashtrack-1.0.17-5.bin",
+      "url": "downloads/trashtrack-1.0.18-5.bin",
       "bytes": 4248092
     }
   ]
